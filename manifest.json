@@ -1,0 +1,21 @@
+{
+  "name": "Daily Bible Parables",
+  "short_name": "Parables",
+  "id": "/",
+  "description": "Daily Bible parables with scripture references, modern explanations, practical applications, and reflective artwork.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a1542",
+  "theme_color": "#1f1847",
+  "categories": ["books", "education", "lifestyle", "religion"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
